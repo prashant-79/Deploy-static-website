@@ -1,4 +1,6 @@
 .terraform/
-.tfstate
-.tfstate.backup
+*.tfstate
+*.tfstate.backup
 .terraform.lock.hcl
+.DS_Store
+*.tfvars
