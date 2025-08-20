@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prashant | Portfolio</title>
+  <style>
+    /* Reset & Base */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header {
+      background: #0d6efd;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: .5rem; }
+    header p { font-size: 1.2rem; }
+
+    /* Sections */
+    section { padding: 3rem 2rem; max-width: 1100px; margin: auto; }
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: #0d6efd;
+      margin: 0.5rem auto 0;
+    }
+
+    /* About section */
+    #about {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    #about img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      animation: fadeIn 1.5s ease forwards;
+      opacity: 0;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    #about p {
+      max-width: 700px;
+      font-size: 1.05rem;
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    .project-card h3 { margin-bottom: .5rem; }
+    .project-card p { font-size: .95rem; color: #555; }
+
+    /* Reviews */
+    .reviews {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    .review {
+      background: #fff;
+      padding: 1.2rem 1.5rem;
+      border-radius: 12px;
+      width: 280px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
+    }
+    .review:nth-child(1) { animation-delay: .2s; }
+    .review:nth-child(2) { animation-delay: .4s; }
+    .review:nth-child(3) { animation-delay: .6s; }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .review p { font-style: italic; margin-bottom: .5rem; }
+    .review span { font-weight: bold; display: block; text-align: right; color: #0d6efd; }
+
+    /* Footer */
+    footer {
+      background: #0d6efd;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Prashant</h1>
+    <p>AWS DevOps Engineer</p>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="profile.png" alt="Prashant Kumar Profile Picture">
+    <p>Hello! I'm Prashant, a passionate DevOps Engineer with expertise in AWS, Kubernetes, CI/CD, Infrastructure Automation, and Cloud Security. I enjoy building scalable and automated systems to deliver reliable solutions.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Expiration Reminder Automation</h3>
+        <p>Automated secret expiration reminders & rotation with integrations to AWS, GitHub, JFrog, Adobe, and Teams.</p>
+      </div>
+      <div class="project-card">
+        <h3>EKS Cluster Automation</h3>
+        <p>Created and managed EKS clusters using AWS CDK with automated AMI updates via GitHub Actions.</p>
+      </div>
+      <div class="project-card">
+        <h3>Jenkins Golden AMI Pipeline</h3>
+        <p>Automated Jenkins AMI updates every 60 days for compliance using CloudFormation & Lambda functions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews">
+    <h2>Reviews</h2>
+    <div class="reviews">
+      <div class="review">
+        <p>"Prashant is a highly skilled DevOps engineer who quickly automates complex workflows."</p>
+        <span>- Team Lead</span>
+      </div>
+      <div class="review">
+        <p>"His knowledge of AWS and Kubernetes is impressive, and he ensures system reliability."</p>
+        <span>- Colleague</span>
+      </div>
+      <div class="review">
+        <p>"Delivered automation that saved us hours of manual work every week."</p>
+        <span>- Manager</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Prashant Kumar | Portfolio</p>
+  </footer>
+
+</body>
+</html>
